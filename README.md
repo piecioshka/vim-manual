@@ -277,8 +277,8 @@ Search in: files, buffers. Some shortcuts:
 
 ### Learn more about Vim
 
-* http://walking-without-crutches.heroku.com/ - TextMate vs. Vim - useful presentation
-* http://walking-without-crutches.heroku.com/image/images/vi-vim-cheat-sheet.png - cool cheat sheet
+* https://web.archive.org/web/20130520070734/http://walking-without-crutches.heroku.com/ - TextMate vs. Vim - useful presentation
+* https://web.archive.org/web/20130928153015/http://walking-without-crutches.heroku.com/image/images/vi-vim-cheat-sheet.png - cool cheat sheet
 * http://vimcasts.org/ - video cast about Vim
 * http://www.vim.org/docs.php - full Vim documentation
 * http://www.cs.swarthmore.edu/help/vim/ - tips and tricks with Vim
